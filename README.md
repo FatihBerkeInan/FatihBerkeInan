@@ -63,9 +63,9 @@ I'm an honors biomedical engineering student at Georgia Tech, working on wearabl
 
 
 
-*A closer look at BreathComm:* three breaths, one word. An illustrative sketch of the idea.
+*A closer look at SCRIBE:* hardware architecture from our collaborative research on cardiac and respiratory sensing.
 
-<a href="#breathcomm"><img src="assets/breathcomm-overview.svg" align="left" height="200" alt="Illustration of three breathing patterns forming a word in BreathComm" /></a>
+<a href="#scribe"><img src="assets/scribe-hardware.jpg" align="left" height="280" alt="SCRIBE chest-patch exploded hardware view, sensor electronics, and system architecture" /></a>
 <br><br><br><br><br><br><br><br><br>
 
 
