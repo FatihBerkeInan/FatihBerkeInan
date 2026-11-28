@@ -22,7 +22,7 @@ I'm an honors biomedical engineering student at Georgia Tech, working on wearabl
 
 - [x] Co-developing [**BreathComm**](https://github.com/FatihBerkeInan/breathcomm_app): an experimental wearable interface that decodes three-breath patterns into eight words
 - [x] Research contributor to [**SCRIBE**](#scribe): a multimodal chest patch for simultaneous cardiac and respiratory monitoring
-- [x] Designing a [**Thumb ECG Card**](#thumb-ecg-card): a credit-card-sized, two-thumb ECG prototype with simulation and PCB design work
+- [x] Designing a [**Thumb ECG Card**](https://github.com/FatihBerkeInan/thumb-ecg-card): a credit-card-sized, two-thumb ECG prototype with simulation and PCB design work
 
 
 ## Data analysis
