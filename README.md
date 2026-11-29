@@ -34,10 +34,10 @@ I'm an honors biomedical engineering student at Georgia Tech, working on wearabl
 
 - [x] [**FacePulse**](https://github.com/FatihBerkeInan/facepulse): A webcam pulse-sensing application exploring the possibilities and limitations of contactless measurement
 - [x] [**BreathaBear**](https://github.com/FatihBerkeInan/breathabear): A plush-toy interface for respiratory-effort sensing through SCM surface EMG and quantitative signal analysis
-- [x] [**Bioelectronic Wound Dressing**](#bioelectronic-wound-dressing): Contributed wireless firmware for a flexible, multi-sensor temperature-mapping research platform
-- [x] [**Graphene Electrode Arrays**](#graphene-electrode-arrays): Research on laser-induced graphene electrodes for high-throughput electrochemical sensing
-- [x] [**PEEcekeepers**](#peecekeepers): A team design project exploring discreet urine management and leak sensing for female athletes
-- [x] [**Thermal Specimen Cup**](#thermal-specimen-cup): An insulated specimen-cup prototype developed through CAD, 3D printing, and comparative thermal testing
+- [x] [**Bioelectronic Wound Dressing**](https://www.spiedigitallibrary.org/conference-proceedings-of-spie/PC13838/3077602/Development-of-a-wearable-bioelectronic-dressing-for-early-detection-of/10.1117/12.3077602.full): Contributed wireless firmware for a flexible, multi-sensor temperature-mapping research platform
+- [x] [**Graphene Electrode Arrays**](https://github.com/FatihBerkeInan/graphene-electrode-arrays): Research on laser-induced graphene electrodes for high-throughput electrochemical sensing
+- [x] [**PEEcekeepers**](https://github.com/FatihBerkeInan/peecekeepers): A wearable urine-management system integrating discreet collection, motion testing, and graphene leak-sensor characterization
+- [x] [**Thermal Specimen Cup**](https://github.com/FatihBerkeInan/thermal-specimen-cup): An insulated specimen-cup prototype developed through CAD, 3D printing, and comparative thermal testing
 
 ## Art
 
