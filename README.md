@@ -21,14 +21,14 @@ I'm an honors biomedical engineering student at Georgia Tech, working on wearabl
 ## Main projects
 
 - [x] Co-developing [**BreathComm**](https://github.com/FatihBerkeInan/breathcomm_app): an experimental wearable interface that decodes three-breath patterns into eight words
-- [x] Research contributor to [**SCRIBE**](#scribe): a multimodal chest patch for simultaneous cardiac and respiratory monitoring
+- [x] Research contributor to [**SCRIBE**](https://ieeexplore.ieee.org/abstract/document/11569880/): a multimodal chest patch for simultaneous cardiac and respiratory monitoring
 - [x] Designing a [**Thumb ECG Card**](https://github.com/FatihBerkeInan/thumb-ecg-card): a credit-card-sized, two-thumb ECG prototype with simulation and PCB design work
 
 
 ## Data analysis
 
 - [x] [**Cuffless Blood Pressure**](https://github.com/FatihBerkeInan/vitaldb-insufflation-cuffless-bp): Investigating how changing physiology affects calibration and the reliability of wearable estimates
-- [x] [**Clinical AI Evaluation**](#clinical-ai-evaluation): Co-authored research assessing the reliability, quality, and readability of language-model responses for surgical decision support
+- [x] [**Clinical AI Evaluation**](https://www.mdpi.com/2075-4418/16/20/3335): Co-authored research assessing the reliability, quality, and readability of language-model responses for surgical decision support
 
 ## Biomedical engineering
 
