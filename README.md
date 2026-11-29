@@ -33,7 +33,7 @@ I'm an honors biomedical engineering student at Georgia Tech, working on wearabl
 ## Biomedical engineering
 
 - [x] [**FacePulse**](https://github.com/FatihBerkeInan/facepulse): A webcam pulse-sensing application exploring the possibilities and limitations of contactless measurement
-- [x] [**BreathaBear**](#breathabear): A team-designed pediatric respiratory-monitoring concept combining a plush toy with muscle-signal sensing
+- [x] [**BreathaBear**](https://github.com/FatihBerkeInan/breathabear): A team-designed pediatric respiratory-monitoring concept combining a plush toy with muscle-signal sensing
 - [x] [**Bioelectronic Wound Dressing**](#bioelectronic-wound-dressing): Contributed wireless firmware for a flexible, multi-sensor temperature-mapping research platform
 - [x] [**Graphene Electrode Arrays**](#graphene-electrode-arrays): Research on laser-induced graphene electrodes for high-throughput electrochemical sensing
 - [x] [**PEEcekeepers**](#peecekeepers): A team design project exploring discreet urine management and leak sensing for female athletes
