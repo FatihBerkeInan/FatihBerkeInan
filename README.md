@@ -54,7 +54,7 @@ I'm an honors biomedical engineering student at Georgia Tech, working on wearabl
 
 ## Random, unfinished or old
 
-- [x] [**Rock, Paper, Robot**](#rock-paper-robot): Camera-based gesture recognition and Arduino control software for a five-motor robotic hand
-- [x] [**Keyboard Acoustic Lab**](#keyboard-acoustic-lab): Experiments in recognizing keystrokes from sound, including where the predictions break down
-- [x] [**RedHalo**](#redhalo): A single-sided LED-ring PCB design with timer circuitry and electrical simulation
+- [x] [**Rock, Paper, Robot**](https://github.com/FatihBerkeInan/rock-paper-robot): Camera-based gesture recognition and Arduino control software for a five-motor robotic hand
+- [x] [**Keyboard Acoustic Lab**](https://github.com/FatihBerkeInan/keyboard-acoustic-lab): Acoustic signal processing and machine learning for keystroke recognition, with session-separated evaluation
+- [x] [**RedHalo**](https://github.com/FatihBerkeInan/redhalo): A single-sided LED-ring PCB design with timer circuitry and electrical simulation
 - [x] [**Questions in Progress**](#questions-in-progress): Notes on perception, learning, sensory interfaces, and ideas worth investigating further
