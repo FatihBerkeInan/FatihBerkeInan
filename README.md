@@ -27,7 +27,7 @@ I'm an honors biomedical engineering student at Georgia Tech, working on wearabl
 
 ## Data analysis
 
-- [x] [**Cuffless Blood Pressure**](#cuffless-blood-pressure): Investigating how changing physiology affects calibration and the reliability of wearable estimates
+- [x] [**Cuffless Blood Pressure**](https://github.com/FatihBerkeInan/vitaldb-insufflation-cuffless-bp): Investigating how changing physiology affects calibration and the reliability of wearable estimates
 - [x] [**Clinical AI Evaluation**](#clinical-ai-evaluation): Co-authored research assessing the reliability, quality, and readability of language-model responses for surgical decision support
 
 ## Biomedical engineering
