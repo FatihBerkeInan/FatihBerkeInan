@@ -20,24 +20,24 @@ I'm an honors biomedical engineering student at Georgia Tech, working on wearabl
 
 ## Main projects
 
-- [x] Co-developing [**BreathComm**](https://github.com/FatihBerkeInan/breathcomm_app): an experimental wearable interface that decodes three-breath patterns into eight words
+- [x] Co-developing [**BreathComm**](https://github.com/FatihBerkeInan/BreathComm): an experimental wearable interface that decodes three-breath patterns into eight words
 - [x] Research contributor to [**SCRIBE**](https://ieeexplore.ieee.org/abstract/document/11569880/): a multimodal chest patch for simultaneous cardiac and respiratory monitoring
-- [x] Designing a [**Thumb ECG Card**](https://github.com/FatihBerkeInan/thumb-ecg-card): a credit-card-sized, two-thumb ECG prototype with simulation and PCB design work
+- [x] Designing a [**Card-Sized ECG**](https://github.com/FatihBerkeInan/Card-Sized-ECG): a credit-card-sized, two-thumb ECG prototype with simulation and PCB design work
 
 
 ## Data analysis
 
-- [x] [**Cuffless Blood Pressure**](https://github.com/FatihBerkeInan/vitaldb-insufflation-cuffless-bp): Investigating how changing physiology affects calibration and the reliability of wearable estimates
+- [x] [**Cuffless BP Recalibration**](https://github.com/FatihBerkeInan/Cuffless-BP-Recalibration): Investigating how changing physiology affects calibration and the reliability of wearable estimates
 - [x] [**Clinical AI Evaluation**](https://www.mdpi.com/2075-4418/16/20/3335): Co-authored research assessing the reliability, quality, and readability of language-model responses for surgical decision support
 
 ## Biomedical engineering
 
-- [x] [**FacePulse**](https://github.com/FatihBerkeInan/facepulse): A webcam pulse-sensing application exploring the possibilities and limitations of contactless measurement
-- [x] [**BreathaBear**](https://github.com/FatihBerkeInan/breathabear): A plush-toy interface for respiratory-effort sensing through SCM surface EMG and quantitative signal analysis
+- [x] [**FacePulse**](https://github.com/FatihBerkeInan/FacePulse): A webcam pulse-sensing application exploring the possibilities and limitations of contactless measurement
+- [x] [**BreathABear**](https://github.com/FatihBerkeInan/BreathABear): A plush-toy interface for respiratory-effort sensing through SCM surface EMG and quantitative signal analysis
 - [x] [**Bioelectronic Wound Dressing**](https://www.spiedigitallibrary.org/conference-proceedings-of-spie/PC13838/3077602/Development-of-a-wearable-bioelectronic-dressing-for-early-detection-of/10.1117/12.3077602.full): Contributed wireless firmware for a flexible, multi-sensor temperature-mapping research platform
-- [x] [**Graphene Electrode Arrays**](https://github.com/FatihBerkeInan/graphene-electrode-arrays): Research on laser-induced graphene electrodes for high-throughput electrochemical sensing
-- [x] [**PEEcekeepers**](https://github.com/FatihBerkeInan/peecekeepers): A wearable urine-management system integrating discreet collection, motion testing, and graphene leak-sensor characterization
-- [x] [**Thermal Specimen Cup**](https://github.com/FatihBerkeInan/thermal-specimen-cup): An insulated specimen-cup prototype developed through CAD, 3D printing, and comparative thermal testing
+- [x] [**Laser-Induced Graphene Electrodes**](https://github.com/FatihBerkeInan/Laser-Induced-Graphene-Electrodes): Research on laser-induced graphene electrodes for high-throughput electrochemical sensing
+- [x] [**PEEcekeepers**](https://github.com/FatihBerkeInan/PEEcekeepers): A wearable urine-management system integrating discreet collection, motion testing, and graphene leak-sensor characterization
+- [x] [**Temperature-Controlled Specimen Cup**](https://github.com/FatihBerkeInan/Temperature-Controlled-Specimen-Cup): An insulated specimen-cup prototype developed through CAD, 3D printing, and comparative thermal testing
 
 ## Art
 
@@ -54,7 +54,7 @@ I'm an honors biomedical engineering student at Georgia Tech, working on wearabl
 
 ## Random, unfinished or old
 
-- [x] [**Rock, Paper, Robot**](https://github.com/FatihBerkeInan/rock-paper-robot): Camera-based gesture recognition and Arduino control software for a five-motor robotic hand
-- [x] [**Keyboard Acoustic Lab**](https://github.com/FatihBerkeInan/keyboard-acoustic-lab): Acoustic signal processing and machine learning for keystroke recognition, with session-separated evaluation
-- [x] [**RedHalo**](https://github.com/FatihBerkeInan/redhalo): A single-sided LED-ring PCB design with timer circuitry and electrical simulation
+- [x] [**Rock, Paper, Robot**](https://github.com/FatihBerkeInan/Rock-Paper-Robot): Camera-based gesture recognition and Arduino control software for a five-motor robotic hand
+- [x] [**Acoustic Keystroke Recognition**](https://github.com/FatihBerkeInan/Acoustic-Keystroke-Recognition): Acoustic signal processing and machine learning for keystroke recognition, with session-separated evaluation
+- [x] [**RedHalo**](https://github.com/FatihBerkeInan/RedHalo): A single-sided LED-ring PCB design with timer circuitry and electrical simulation
 - [x] [**Questions in Progress**](#questions-in-progress): Notes on perception, learning, sensory interfaces, and ideas worth investigating further
